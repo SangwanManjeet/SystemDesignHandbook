@@ -1,0 +1,46 @@
+/* ---------- Layout ---------- */
+.md-grid { max-width: 1440px; }
+
+/* ---------- Custom page statuses (shown as icons in the nav) ---------- */
+:root {
+  --md-status--planned: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16m0-18a10 10 0 1 1 0 20 10 10 0 0 1 0-20m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg>');
+  --md-status--draft: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>');
+}
+.md-status--planned::after {
+  -webkit-mask-image: var(--md-status--planned);
+          mask-image: var(--md-status--planned);
+}
+.md-status--draft::after {
+  -webkit-mask-image: var(--md-status--draft);
+          mask-image: var(--md-status--draft);
+}
+
+/* ---------- Quick Revision / Deep Dive switcher ---------- */
+.doc-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+}
+.doc-switcher .md-button { margin: 0; font-size: 0.7rem; padding: 0.35em 1.1em; }
+
+/* ---------- Status chips used in tables ---------- */
+.chip {
+  display: inline-block;
+  padding: 0.1em 0.6em;
+  border-radius: 1em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.chip--planned { background: var(--md-default-fg-color--lightest); color: var(--md-default-fg-color--light); }
+.chip--draft   { background: #fff3cd; color: #7a5b00; }
+.chip--done    { background: #d1f2df; color: #146c3a; }
+[data-md-color-scheme="slate"] .chip--draft { background: #4a3d10; color: #ffe08a; }
+[data-md-color-scheme="slate"] .chip--done  { background: #123d27; color: #8fe3b4; }
+
+/* ---------- Mermaid: keep wide diagrams scrollable on phones ---------- */
+.md-typeset .mermaid { overflow-x: auto; }
+
+/* ---------- Tables: wrap long content on small screens ---------- */
+.md-typeset table:not([class]) { font-size: 0.72rem; }

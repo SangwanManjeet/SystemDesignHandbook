@@ -1,0 +1,250 @@
+# ------------------------------------------------------------------
+# Site metadata
+# Replace YOUR-GITHUB-USERNAME everywhere in this file before deploying.
+# ------------------------------------------------------------------
+site_name: System Design Interview Handbook
+site_description: >-
+  First-principles system design notes for senior engineering interviews:
+  fundamentals, building-block internals and end-to-end distributed system designs.
+site_author: Manjeet
+site_url: https://YOUR-GITHUB-USERNAME.github.io/System-Design-Interview-Handbook/
+repo_name: System-Design-Interview-Handbook
+repo_url: https://github.com/YOUR-GITHUB-USERNAME/System-Design-Interview-Handbook
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 Manjeet
+
+# ------------------------------------------------------------------
+# Theme
+# ------------------------------------------------------------------
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/sitemap-outline
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  favicon: assets/favicon.svg
+  palette:
+    # Follow the operating-system preference by default
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to system preference
+  features:
+    # Navigation
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer          # previous / next page links
+    - toc.follow
+    # Search
+    - search.suggest
+    - search.highlight
+    - search.share
+    # Content
+    - content.code.copy          # copy button on every code block
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+    - content.action.edit
+
+# ------------------------------------------------------------------
+# Plugins
+# ------------------------------------------------------------------
+plugins:
+  - search:
+      separator: '[\s​\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+  - tags
+
+# ------------------------------------------------------------------
+# Markdown extensions
+# ------------------------------------------------------------------
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.smartsymbols
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+# ------------------------------------------------------------------
+# Extra
+# ------------------------------------------------------------------
+extra:
+  status:
+    planned: Planned - placeholder page, no content yet
+    draft: Draft - work in progress
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/YOUR-GITHUB-USERNAME/System-Design-Interview-Handbook
+      name: Source on GitHub
+
+extra_css:
+  - stylesheets/extra.css
+
+# Fail the strict build on broken internal links and anchors
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+# ------------------------------------------------------------------
+# Navigation
+# ------------------------------------------------------------------
+nav:
+  - Home: index.md
+  - Guide:
+      - guide/index.md
+      - Writing Conventions: guide/conventions.md
+      - Quick Revision Template: templates/quick-revision.md
+      - Interview Deep Dive Template: templates/deep-dive.md
+  - Fundamentals:
+      - fundamentals/index.md
+  - Building Blocks:
+      - building-blocks/index.md
+  - System Designs:
+      - systems/index.md
+      - Distributed Cache:
+          - systems/distributed-cache/index.md
+          - Quick Revision: systems/distributed-cache/quick-revision.md
+          - Interview Deep Dive: systems/distributed-cache/deep-dive.md
+      - Distributed Rate Limiter:
+          - systems/distributed-rate-limiter/index.md
+          - Quick Revision: systems/distributed-rate-limiter/quick-revision.md
+          - Interview Deep Dive: systems/distributed-rate-limiter/deep-dive.md
+      - Distributed Message Queue:
+          - systems/distributed-message-queue/index.md
+          - Quick Revision: systems/distributed-message-queue/quick-revision.md
+          - Interview Deep Dive: systems/distributed-message-queue/deep-dive.md
+      - Distributed Pub/Sub:
+          - systems/distributed-pub-sub/index.md
+          - Quick Revision: systems/distributed-pub-sub/quick-revision.md
+          - Interview Deep Dive: systems/distributed-pub-sub/deep-dive.md
+      - Distributed Blob Store:
+          - systems/distributed-blob-store/index.md
+          - Quick Revision: systems/distributed-blob-store/quick-revision.md
+          - Interview Deep Dive: systems/distributed-blob-store/deep-dive.md
+      - Distributed Search System:
+          - systems/distributed-search-system/index.md
+          - Quick Revision: systems/distributed-search-system/quick-revision.md
+          - Interview Deep Dive: systems/distributed-search-system/deep-dive.md
+      - Distributed Monitoring System:
+          - systems/distributed-monitoring-system/index.md
+          - Quick Revision: systems/distributed-monitoring-system/quick-revision.md
+          - Interview Deep Dive: systems/distributed-monitoring-system/deep-dive.md
+      - Distributed Task Scheduler:
+          - systems/distributed-task-scheduler/index.md
+          - Quick Revision: systems/distributed-task-scheduler/quick-revision.md
+          - Interview Deep Dive: systems/distributed-task-scheduler/deep-dive.md
+      - Distributed Sharded Counter:
+          - systems/distributed-sharded-counter/index.md
+          - Quick Revision: systems/distributed-sharded-counter/quick-revision.md
+          - Interview Deep Dive: systems/distributed-sharded-counter/deep-dive.md
+      - Distributed URL Shortener:
+          - systems/distributed-url-shortener/index.md
+          - Quick Revision: systems/distributed-url-shortener/quick-revision.md
+          - Interview Deep Dive: systems/distributed-url-shortener/deep-dive.md
+      - YouTube-like Video Platform:
+          - systems/youtube-video-platform/index.md
+          - Quick Revision: systems/youtube-video-platform/quick-revision.md
+          - Interview Deep Dive: systems/youtube-video-platform/deep-dive.md
+      - Twitter-like System:
+          - systems/twitter-like-system/index.md
+          - Quick Revision: systems/twitter-like-system/quick-revision.md
+          - Interview Deep Dive: systems/twitter-like-system/deep-dive.md
+      - Quora-like Q&A Platform:
+          - systems/quora-qa-platform/index.md
+          - Quick Revision: systems/quora-qa-platform/quick-revision.md
+          - Interview Deep Dive: systems/quora-qa-platform/deep-dive.md
+      - WhatsApp-like Messaging System:
+          - systems/whatsapp-messaging-system/index.md
+          - Quick Revision: systems/whatsapp-messaging-system/quick-revision.md
+          - Interview Deep Dive: systems/whatsapp-messaging-system/deep-dive.md
+      - Typeahead Suggestion System:
+          - systems/typeahead-suggestion-system/index.md
+          - Quick Revision: systems/typeahead-suggestion-system/quick-revision.md
+          - Interview Deep Dive: systems/typeahead-suggestion-system/deep-dive.md
+      - Google Maps-like Navigation System:
+          - systems/maps-navigation-system/index.md
+          - Quick Revision: systems/maps-navigation-system/quick-revision.md
+          - Interview Deep Dive: systems/maps-navigation-system/deep-dive.md
+      - Yelp-like Local Business Search:
+          - systems/yelp-local-business-search/index.md
+          - Quick Revision: systems/yelp-local-business-search/quick-revision.md
+          - Interview Deep Dive: systems/yelp-local-business-search/deep-dive.md
+      - Uber-like Ride-Hailing System:
+          - systems/uber-ride-hailing-system/index.md
+          - Quick Revision: systems/uber-ride-hailing-system/quick-revision.md
+          - Interview Deep Dive: systems/uber-ride-hailing-system/deep-dive.md
+      - Distributed Web Crawler:
+          - systems/distributed-web-crawler/index.md
+          - Quick Revision: systems/distributed-web-crawler/quick-revision.md
+          - Interview Deep Dive: systems/distributed-web-crawler/deep-dive.md
+      - Google Docs-like Collaborative Editor:
+          - systems/google-docs-collaborative-editor/index.md
+          - Quick Revision: systems/google-docs-collaborative-editor/quick-revision.md
+          - Interview Deep Dive: systems/google-docs-collaborative-editor/deep-dive.md
+      - CI/CD Code Deployment System:
+          - systems/code-deployment-system/index.md
+          - Quick Revision: systems/code-deployment-system/quick-revision.md
+          - Interview Deep Dive: systems/code-deployment-system/deep-dive.md
+      - LeetCode-like Online Judge:
+          - systems/leetcode-online-judge/index.md
+          - Quick Revision: systems/leetcode-online-judge/quick-revision.md
+          - Interview Deep Dive: systems/leetcode-online-judge/deep-dive.md
