@@ -7,9 +7,9 @@ site_description: >-
   First-principles system design notes for senior engineering interviews:
   fundamentals, building-block internals and end-to-end distributed system designs.
 site_author: Manjeet
-site_url: https://YOUR-GITHUB-USERNAME.github.io/System-Design-Interview-Handbook/
+site_url: https://SangwanManjeet.github.io/System-Design-Interview-Handbook/
 repo_name: System-Design-Interview-Handbook
-repo_url: https://github.com/YOUR-GITHUB-USERNAME/System-Design-Interview-Handbook
+repo_url: https://github.com/SangwanManjeet/System-Design-Interview-Handbook
 edit_uri: edit/main/docs/
 copyright: Copyright &copy; 2026 Manjeet
 
@@ -131,7 +131,7 @@ extra:
     draft: Draft - work in progress
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/YOUR-GITHUB-USERNAME/System-Design-Interview-Handbook
+      link: https://github.com/SangwanManjeet/System-Design-Interview-Handbook
       name: Source on GitHub
 
 extra_css:
